@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+data/
+models/*.pth
+models/*.pt
+models/*.onnx
+models/*.bin
+
+.env
+*.log
+
+.DS_Store
+Thumbs.db
+
+# Keep committed result figures; ignore local experiment dumps if needed
+results/*.tmp
